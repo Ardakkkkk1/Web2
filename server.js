@@ -12,6 +12,10 @@ app.get("/", (req, res) => {
   res.json({ status: "ok", message: "API is running" });
 });
 
+app.get("/version", (req, res) => {
+  res.json({ version: "1.1", updatedAt: "2026-01-30" });
+});
+
 app.use("/api/items", itemsRouter);
 
 app.use((req, res) => {
